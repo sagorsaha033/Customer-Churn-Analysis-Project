@@ -185,11 +185,3 @@ Open your browser at `http://localhost:8501`
 - **Target variable:** `Churn` (Yes / No)
 
 ---
-
-## 👤 Author
-
-**Your Name**
-- GitHub: [@your_username](https://github.com/your_username)
-- LinkedIn: [your_linkedin](https://linkedin.com/in/your_linkedin)
-
----
